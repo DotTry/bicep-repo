@@ -7,3 +7,12 @@ exec(userInput, (err, stdout, stderr) => {
   }
   console.log(`Result: ${stdout}`);
 });
+
+
+const userInput = getUntrustedInput();
+eval(userInput);
+const crypto = require("crypto");
+crypto.createHash("md5"). update(password).digest("hex");
+const password = "Password!";
+const pat = 'ghp_A1bC2dE3fH41J5kT4mN7oP8qR9sT8u';
+      
